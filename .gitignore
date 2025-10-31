@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# OAuth2 credentials and tokens (keep these secret!)
+credentials.json
+token.json
+
+# Dependencies
+node_modules/
+
+# Downloaded files
+downloads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
